@@ -1,7 +1,8 @@
 import os
 
-class Vseved():
-    def provedi(self, dir):
-        for root, dirs, files in os.walk(dir):
+
+class Vseved:
+    def provedi(self, dir_path):
+        for root, dirs, files in os.walk(dir_path):
             for f in files:
-                yield f"{root}/{f}"
+                yield os.path.join(root, f)

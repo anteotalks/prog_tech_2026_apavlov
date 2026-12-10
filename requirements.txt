@@ -1,0 +1,11 @@
+pillow
+openpyxl
+python-docx
+python-pptx
+pypdf
+beautifulsoup4
+lxml
+av
+tqdm
+pandas
+numpy
